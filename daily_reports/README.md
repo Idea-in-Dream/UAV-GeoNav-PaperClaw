@@ -2,6 +2,43 @@
 
 最近三天日报（最新在前）：
 
+# [20261130](./202611/20261130.md)
+<!-- UAV_GEONAV_PAPERCLAW_REPORT -->
+
+## 📌 今日概况
+
+今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 6 篇；最终纳入日报 6 篇。
+
+今日研究聚焦于多模态融合定位与跨视角地理定位的鲁棒性提升。LiDAR-惯性-视觉里程计在退化场景与卷帘快门建模上取得进展，同时基于先验地图的全局重定位方法受到关注。跨视角定位方面，无需训练的后处理与区域证据空间归纳偏置成为提升匹配精度的新思路。此外，热红外与可见光图像转换及自适应多分辨率建图也展示了在GNSS拒止环境下的应用潜力。
+
+## ✨ 今日亮点
+
+- LiDAR-惯性-视觉里程计关注卷帘快门与退化场景建模
+- 跨视角地理定位涌现免训练后处理与区域证据方法
+- 先验地图辅助的全局重定位提升GNSS拒止定位鲁棒性
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261130] LP-LIL: Tightly-Coupled LiDAR-Inertial Localization on Prior Maps with Landmark-Pair Global Relocalization | Niu Xiaoji, Zhang Yanlei, Tang Hailiang, Yuan Man, Zhang Tisheng | the GNSS Research Center, Wuhan University, Wuhan, China；the Hubei Luojia Laboratory, Wuhan, China (；School of Geodesy and Geomatics and the GNSS Research Center, Wuhan University, Wuhan, China (；the GNSS Research Center, Wuhan University, Wuhan, China ( | 提出紧耦合LiDAR-惯性定位方法，利用地标对全局重定位在先验地图上实现GNSS拒止环境下的鲁棒定位。 | [#303](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/303) |
+| [20261130] FAST-LIVO-RS:Rolling-Shutter Aware LiDAR-Inertial-Visual Odometry | Zhu Haoda, Hong Xiangyu, Zheng Chunran, Li Haotian, Zhang Fu | Department of Mechanical Engineering, The University of Hong Kong, Hong Kong SAR, China | 提出卷帘快门感知的LiDAR-惯性-视觉里程计，提升动态场景下多传感器融合的时空一致性。 | [#304](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/304) |
+| [20261130] Diagnose, Then Correct: Training-Free Post-Processing for Cross-View Geo-Localization | Jiang Yehong, Cao Wilson | Massachusetts Institute of Technology, United States；University-1652 matches recovered only by | 提出免训练后处理框架，通过诊断与校正提升跨视角地理定位的匹配精度，无需额外训练。 | [#305](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/305) |
+| [20261130] Match Before You Merge: Region Evidence as a Spatial Inductive Bias for Cross-View Localization | Liu Jialang, Tong Tianfang, Zhou Le, Wei Yingmei, Guo Yanming | National Key Laboratory for Big Data and Decision；National University of Defense Technology (NUDT), Hunan, China；Changsha University of Science and Technology (CSUST), Hunan, China；Shanghai Jiao Tong University, Shanghai, China | 引入区域证据作为空间归纳偏置，在跨视角定位中先匹配区域再融合，提升定位鲁棒性。 | [#306](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/306) |
+| [20261130] DALIO: Degeneracy-Aware, Efficient LiDAR-Inertial Odometry with Adaptive Multi-Resolution Mapping | Zhu Haoda, Zhu Fangcheng, Fang Yuhao, Han Jiale, Ren Yunfan, Liang Siqi, Yin Longji, Mei Jie, Zhang Fu | Department of Mechanical Engineering, The University of Hong Kong, Hong Kong SAR, China；School of Intelligence Science and Engineering, Harbin Institute of Technology, Shenzhen, China | 提出退化感知的高效LiDAR-惯性里程计，采用自适应多分辨率建图应对几何退化场景。 | [#307](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/307) |
+| [20261130] DAWN: Regression and Flow Matching on LoRA-Tuned DINOv3 for Thermal-to-Visible Drone Imagery | Dumbre Chaitanya, Udaseen Rachit, Baraskar Trupti | School of Computer Science and Engineering, MIT World Peace University, Pune, India | 基于LoRA微调DINOv3，结合回归与流匹配实现热红外到可见光无人机影像的转换与定位。 | [#308](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/308) |
+
+## 🔎 观察
+
+- 多传感器融合里程计正从简单松耦合转向对卷帘快门、几何退化等实际误差源的精细建模。
+- 跨视角定位研究开始重视无需额外训练的后处理与空间先验注入，以降低部署成本并提升泛化性。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261127](./202611/20261127.md)
 <!-- UAV_GEONAV_PAPERCLAW_REPORT -->
 
@@ -35,40 +72,6 @@ Powered by OpenClaw🦞
 
 - 当日无成功纳入论文，建议优先检查候选筛选结果与失败原因。
 - 若连续出现空日报，应复核 arXiv 日期窗口、关键词配置与 LLM 筛选输出。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261125](./202611/20261125.md)
-<!-- UAV_GEONAV_PAPERCLAW_REPORT -->
-
-## 📌 今日概况
-
-今日共检索候选论文 14 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 3 篇。
-
-今日研究聚焦于无GNSS环境下的空间感知与度量恢复。三项工作分别从协同高斯SLAM、视觉惯性锚定的度量升级以及双流视觉世界模型切入，体现了多传感器融合与几何一致性约束的深化趋势。同时，面向无人机动作条件建模的数据集与基准构建受到关注，表明该领域正从单一定位向可预测、可交互的场景理解延伸。
-
-## ✨ 今日亮点
-
-- 协同高斯SLAM引入传感器锚定与全局一致性约束，提升无GNSS重建鲁棒性。
-- 视觉惯性锚定突破Sim(3)限制，实现前馈几何的度量尺度恢复。
-- 双6-DoF视觉流融入动作条件世界模型，增强无人机场景动态预测能力。
-
-## 🗂 今日文章列表
-
-| 标题 | 作者 | 单位 | 一句话概括 | Issue |
-|---|---|---|---|---|
-| [20261125] CADENCE: Sensor-GroundedWorld-Consistent Gaussian SLAM for Collaborative Mobile Reconstruction | Reshad Ul Karim, Samin Abrar, Md Rashad Al Hasan Rony | BRAC University, Dhaka, Bangladesh；AI Competence Center, Deutsche Telekom AG | 提出CADENCE，利用传感器锚定与全局一致性高斯SLAM实现协同移动重建，面向无GNSS场景。 | [#297](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/297) |
-| [20261125] ProManO: Beyond Sim(3) for Metric Upgrade of Feed-Forward Geometry with Visual-Inertial Anchors | Hu Lingxiang, Zhao Zhenjun, Shao Qi, Naima Ait Oufroukh, Bonardi Fabien, Ghandour Raymond, Yuan Shenghai, Civera Javier, Huang Baoru | Université Paris-Saclay, Univ Évry, IBISC, France；University of Liverpool, UK；American University of the Middle East, Kuwait；Nanyang Technological University, Singapore | 提出ProManO，借助视觉惯性锚点将前馈几何从Sim(3)升级至度量尺度，提升定位精度。 | [#298](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/298) |
-| [20261125] DuoWM:Integrating Dual 6-DoF Visual Flows into Action-Conditioned Drone World Model | Li Zixuan, Huang Kangyao, Xu Meng, Tian Wan, Tang Xiaoyu, Sun Jinge, Yao Yingliang, Chen He, Meng Lingzhong, Xue Yunzhi, Chen Jingyu | University of International Business and Economics (uibe.edu.cn)；Tsinghua University (tsinghua.edu.cn)；Peking University (pku.edu.cn)；University of the Chinese Academy of Sciences (ucas.ac.cn)；QiYuanLab (qiyuanlab.com)；Beihang University (buaa.edu.cn)；Institute of Software, Chinese Academy of Sciences (iscas.ac.cn)；Institute of AI for Industries (iaii.ac.cn) | 提出DuoWM，将双6-DoF视觉流集成到动作条件无人机世界模型，并构建相关数据集基准。 | [#299](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/299) |
-
-## 🔎 观察
-
-- 无GNSS定位正从单一SLAM向多源锚定与度量恢复演进，几何一致性成为核心约束。
-- 无人机世界模型开始强调动作条件与视觉流耦合，数据集与基准建设同步推进。
 
 ---
 
