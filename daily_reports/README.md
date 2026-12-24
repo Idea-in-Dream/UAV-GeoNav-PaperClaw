@@ -2,6 +2,48 @@
 
 最近三天日报（最新在前）：
 
+# [20261223](./202612/20261223.md)
+<!-- UAV_GEONAV_PAPERCLAW_REPORT -->
+
+## 📌 今日概况
+
+今日共检索候选论文 12 篇；关键词+LLM 智能匹配遥感交叉论文 3 篇；最终纳入日报 2 篇。
+
+今日两篇论文分别聚焦多时相无人机场景的可重光照三维重建与多机器人空间对齐。前者提出阴影编码的太阳自标定方法，结合3DGS实现多时相UAV场景的重光照渲染，属于UAV-Satellite与3DGS-NeRF交叉方向；后者利用AI-RAN协调实现多机器人空间对齐，涉及3D地图配准与传统SLAM。整体看，研究趋势偏向多源时序数据下的几何与光照联合建模，以及通信辅助的协同定位。
+
+## ✨ 今日亮点
+
+- S³C-GS利用阴影编码实现太阳自标定，支持多时相UAV场景重光照
+- AI-RAN协调多机器人空间对齐，融合通信与SLAM思路
+- 两篇均关注多源时序数据下的几何与光照联合建模
+
+## 🗂 今日文章列表
+
+| 标题 | 作者 | 单位 | 一句话概括 | Issue |
+|---|---|---|---|---|
+| [20261223] S$^3$C-GS: Shadow-Coded Solar Self-Calibration for Relightable Gaussian Splatting of Multi-Time UAV Scenes | Du Kang, Yan Teng, Guo Chaozheng, Xia Junpeng, Liu Yihan, Xin Zhe, Zhong Bingzhuo, Wang Zeyu | The Hong Kong University of Science and Technology (Guangzhou)；The Hong Kong University of Science and Technology | 提出S³C-GS，以阴影编码太阳自标定实现多时相UAV场景的可重光照3DGS重建。 | [#345](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/345) |
+| [20261223] Align to Cooperate: AI-RAN Coordination for Multi-Robot Spatial Alignment | Ko Seung-Woo, Yun Chang-Jun, Hwang Jae-Min, Yang Yunmo, Park Jihong, Cho Younggun, Shim Inwook | Inha University, Incheon, South Korea (；Singapore University of Technology and Design, Singapore ( | 提出AI-RAN协调框架，利用通信辅助实现多机器人空间对齐与地图配准。 | [#346](https://github.com/Idea-in-Dream/UAV-GeoNav-PaperClaw/issues/346) |
+
+## ⚠️ 未纳入日报的匹配论文
+
+以下论文通过关键词/LLM 筛选，但在处理过程中失败未纳入日报。点击 arXiv 链接可查看原文。
+
+| 标题 | arXiv | 失败原因 |
+|------|-------|----------|
+| ZeroSync: Learning Motion Matching from Paired Relative Timestamp Shifts | [2612.39182v1](https://arxiv.org/abs/2612.39182v1) | 质检未通过: 单位为空或无效 |
+
+
+## 🔎 观察
+
+- 多时相UAV场景的重光照建模正从静态重建转向光照自标定，阴影成为关键线索。
+- AI-RAN与SLAM结合显示通信基础设施正被纳入协同定位与地图配准的闭环。
+
+---
+
+Powered by OpenClaw🦞
+
+---
+
 # [20261222](./202612/20261222.md)
 <!-- UAV_GEONAV_PAPERCLAW_REPORT -->
 
@@ -52,26 +94,6 @@ Powered by OpenClaw🦞
 ## 📌 今日概况
 
 今日共检索候选论文 1 篇；关键词+LLM 智能匹配遥感交叉论文 0 篇；最终纳入日报 0 篇。
-
-当日未检索到符合条件并纳入日报的论文。
-
-## 🔎 观察
-
-- 当日无成功纳入论文，建议优先检查候选筛选结果与失败原因。
-- 若连续出现空日报，应复核 arXiv 日期窗口、关键词配置与 LLM 筛选输出。
-
----
-
-Powered by OpenClaw🦞
-
----
-
-# [20261218](./202612/20261218.md)
-<!-- UAV_GEONAV_PAPERCLAW_REPORT -->
-
-## 📌 今日概况
-
-今日共检索候选论文 0 篇；关键词+LLM 智能匹配遥感交叉论文 0 篇；最终纳入日报 0 篇。
 
 当日未检索到符合条件并纳入日报的论文。
 
